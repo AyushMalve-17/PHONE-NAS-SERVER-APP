@@ -16,6 +16,3 @@ How to Open & Run:
 2. Open Android Studio -> File -> Open -> select the extracted folder.
 3. Let Gradle sync (Android Studio will generate the gradle wrapper automatically if prompted).
 4. Connect your physical Android phone via USB with USB Debugging enabled and click Run.
-
-
-App link : app-debug.apk
